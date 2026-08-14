@@ -1,8 +1,11 @@
-<h1 align="center">Hi, I'm Arunima 👋</h1>
+<h1 align="center">Hi, I'm Arunima Das 👋</h1>
 
 <h3 align="center">CSE Undergrad @ IIIT Senapati Manipur · Full-Stack Developer</h3>
 
 <p align="center">
+  <a href="https://portfolio-bice-nu-7w4b8638na.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/arunima-das-523289296/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -17,10 +20,10 @@
 
 I'm a final year CS undergrad who likes building things end-to-end — from the database up to the UI a user actually touches.
 
-- 🔭 Recently built **SpendSmart AI**, an AI-powered resume/SaaS tool integrating the Gemini API
-- 🌱 Exploring real-time systems — built a multiplayer trivia app and building a chat app with collaborative drawing
-- 🎯 Targeting frontend/full-stack web, backend/API, and mobile (Flutter) roles
-- 📍 Based in India · Open to internships and collaboration
+-  Recently built **SpendSmart AI**,an AI-powered SaaS platform for subscription cost optimization
+-  Exploring real-time systems — built a multiplayer trivia app and building a chat app with collaborative drawing
+-  Targeting frontend/full-stack web, backend/API, and mobile (Flutter) roles
+-  Based in India · Open to internships and collaboration
 
 ---
 
