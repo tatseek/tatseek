@@ -18,7 +18,7 @@
 
 ### About me
 
-I'm a final-year CSE undergrad who enjoys figuring out how things work under the hood and building software from the database up to the UI.
+I'm a final-year CSE undergrad with around 1 year of internship experience working on production grade app and website, who enjoys figuring out how things work under the hood and building software from the database up to the UI.
 
 - Mostly spending my time on backend systems, databases, and Rust lately
 - Comfortable hopping around the stack when a project calls for it (React, Node, Python, Flutter)
