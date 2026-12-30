@@ -35,4 +35,4 @@ I'm a final-year CSE undergrad with around 1 year of internship experience worki
 
 ---
 
-<p align="center"><i>Open to internship opportunities · das31arunima@gmail.com</i></p>
+<p align="center"><i>Open to internship and full-time opportunities · das31arunima@gmail.com</i></p>
